@@ -6,6 +6,8 @@ Satu fail `index.html`. Tiada backend, tiada langkah bina, tiada pangkalan data.
 
 Dibina oleh Mohd Syafid, dikongsi supaya sekolah lain boleh guna.
 
+![Poster 1: ciri Pek Tugas Guru](docs/poster-1-ciri.png)
+
 ## Tiga cara guna
 
 ### 1. Biar AI buat untuk anda (disyorkan)
@@ -71,6 +73,8 @@ Emel contoh: `g-10000001@moe-dl.edu.my` hingga `g-10000007@moe-dl.edu.my`.
 
 ## Panduan pemasangan
 
+![Poster 2: apa yang perlu disediakan](docs/poster-2-sediakan.png)
+
 ### Apa yang perlu ada pada komputer anda
 | Perlu | Untuk apa | Semak |
 |---|---|---|
@@ -90,6 +94,8 @@ Akaun yang perlu: GitHub (percuma) dan Vercel (percuma, log masuk dengan GitHub)
 5. **Nama unit** yang membina laman, contoh `Unit ICT` (dipaparkan di belakang pek).
 
 ### Langkah
+![Poster 3: lima langkah](docs/poster-3-langkah.png)
+
 1. Dalam Claude Code, pasang plugin:
    ```
    /plugin marketplace add oyendevlab/pek-tugas
