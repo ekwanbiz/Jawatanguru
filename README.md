@@ -4,7 +4,7 @@ Laman "buka pek kad" untuk agihan tugas guru. Guru taip emel DELIMa, koyak pek, 
 
 Satu fail `index.html`. Tiada backend, tiada langkah bina, tiada pangkalan data. Hos percuma di Vercel.
 
-Dibina oleh Muhammad Syafiq, dikongsi supaya sekolah lain boleh guna.
+Dibina oleh Mohd Syafid, dikongsi supaya sekolah lain boleh guna.
 
 ## Tiga cara guna
 
