@@ -1,0 +1,7 @@
+{
+  "name": "pek-tugas",
+  "version": "1.0.0",
+  "description": "Bina dan deploy laman Pek Tugas Guru: guru taip emel DELIMa, koyak pek kad, belek kad tugas mereka. Satu fail HTML, deploy ke Vercel, kod QR untuk projektor.",
+  "author": { "name": "oyendevlab" },
+  "keywords": ["sekolah", "guru", "tugas", "kad", "vercel", "malaysia"]
+}

@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+*.csv
+!alat/contoh.csv
+.vercel
+.env*

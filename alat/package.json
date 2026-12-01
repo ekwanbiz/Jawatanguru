@@ -1,0 +1,2 @@
+{ "name": "pek-tugas-alat", "private": true, "type": "module",
+  "dependencies": { "qrcode": "^1.5.4", "jsqr": "^1.4.0", "pngjs": "^7.0.0" } }
