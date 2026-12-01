@@ -50,7 +50,17 @@ nama,emel,unit,jawatan,skor
 AMINAH BINTI YUSOF,g-10000001@moe-dl.edu.my,P,Guru Besar,30
 ```
 
-Unit: `K` Kurikulum, `H` HEM, `C` Kokurikulum, `P` Pentadbiran. Satu baris setiap tugas. Bintang: skor 24 ke atas = 5, 20–23 = 4, 15–19 = 3, 10–14 = 2, bawah 10 = 1.
+Unit: `K` Kurikulum, `H` HEM, `C` Kokurikulum, `P` Pentadbiran. Satu baris setiap tugas.
+
+Bintang ditentukan dengan salah satu daripada tiga cara, boleh bercampur baris demi baris:
+
+| Keadaan sekolah | Lajur | Bintang |
+|---|---|---|
+| Ada skor pemberatan tugas | `skor` 0–30 | 24+ = 5, 20–23 = 4, 15–19 = 3, 10–14 = 2, bawah 10 = 1 |
+| Mahu tetapkan sendiri | `bintang` 1–5 | terus |
+| Senarai tugas sahaja | tiada | diteka daripada jawatan: Guru Besar/PK 5, Ketua Panitia/Penyelaras/Setiausaha 4, Guru Kelas/Penasihat/Jurulatih 3, AJK/Pembantu 2 |
+
+Tidak mahu bintang langsung? `python3 alat/jana.py --tanpa-bintang` mematikannya: semua kad satu bingkai, tiada pil bintang.
 
 Kemudian deploy `index.html` ke mana-mana hos statik. Di Vercel: tiada framework, tiada build command, output = root. Sambungkan ke repo GitHub supaya setiap push deploy semula.
 
@@ -73,7 +83,7 @@ Emel contoh: `g-10000001@moe-dl.edu.my` hingga `g-10000007@moe-dl.edu.my`.
 Akaun yang perlu: GitHub (percuma) dan Vercel (percuma, log masuk dengan GitHub). Log masuk kedua-duanya dahulu dengan `gh auth login` dan `vercel login`.
 
 ### Apa yang perlu anda sediakan
-1. **Senarai tugas** dalam CSV dengan lajur `nama,emel,unit,jawatan,skor`, satu baris setiap tugas. Dari Google Sheets: Fail > Muat turun > CSV. Lihat [alat/contoh.csv](alat/contoh.csv).
+1. **Senarai tugas** dalam CSV dengan lajur `nama,emel,unit,jawatan`, satu baris setiap tugas. Dari Google Sheets: Fail > Muat turun > CSV. Lihat [alat/contoh.csv](alat/contoh.csv). Skor pemberatan tidak wajib: tambah lajur `skor` jika ada, lajur `bintang` 1–5 jika mahu tetapkan sendiri, atau biarkan dan bintang diteka daripada jawatan.
 2. **Nama sekolah** penuh dan **tahun** pek.
 3. **Nama projek Vercel**, contoh `pek-tugas-skbd`. Alamat laman menjadi `pek-tugas-skbd.vercel.app`.
 4. **Logo sekolah** (pilihan): PNG atau WebP segi empat sama, bawah 100 KB.
