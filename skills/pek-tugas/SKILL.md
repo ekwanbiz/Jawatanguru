@@ -20,6 +20,11 @@ atau folder repo ini jika dibuka terus). Alat memerlukan Python 3 dan Node 18+.
 
 ## Langkah kerja
 
+### 0. Semak prasyarat dahulu
+Jalankan `node -v`, `python3 --version`, `gh auth status`, `vercel whoami`. Jika ada yang tiada atau belum log masuk,
+beritahu pengguna apa yang perlu dipasang (Node 18+, Python 3, GitHub CLI, Vercel CLI) atau perintah log masuk (`gh auth login`, `vercel login`),
+dan tunggu mereka selesai sebelum meneruskan.
+
 ### 1. Kumpul maklumat (tanya sekali, jangan teka)
 1. Nama sekolah penuh, contoh "SK Bukit Damai".
 2. Tahun pek (lalai: tahun hadapan).

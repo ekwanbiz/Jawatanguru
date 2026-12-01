@@ -2,7 +2,7 @@
   "name": "pek-tugas",
   "description": "Pek Tugas Guru: laman kad tugas guru untuk sekolah Malaysia, satu fail HTML, deploy ke Vercel.",
   "owner": {
-    "name": "oyendevlab"
+    "name": "Muhammad Syafiq"
   },
   "plugins": [
     {

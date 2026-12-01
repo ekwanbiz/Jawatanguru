@@ -4,7 +4,7 @@ Laman "buka pek kad" untuk agihan tugas guru. Guru taip emel DELIMa, koyak pek, 
 
 Satu fail `index.html`. Tiada backend, tiada langkah bina, tiada pangkalan data. Hos percuma di Vercel.
 
-Dibina untuk SK Putrajaya Presint 17(1) oleh Unit ICT, dikongsi supaya sekolah lain boleh guna.
+Dibina oleh Muhammad Syafiq, dikongsi supaya sekolah lain boleh guna.
 
 ## Tiga cara guna
 
@@ -58,6 +58,41 @@ Kemudian deploy `index.html` ke mana-mana hos statik. Di Vercel: tiada framework
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/oyendevlab/pek-tugas)
 
 Emel contoh: `g-10000001@moe-dl.edu.my` hingga `g-10000007@moe-dl.edu.my`.
+
+## Panduan pemasangan
+
+### Apa yang perlu ada pada komputer anda
+| Perlu | Untuk apa | Semak |
+|---|---|---|
+| [Claude Code](https://claude.com/claude-code) dengan akaun Claude | AI yang menjalankan langkah-langkah | `claude --version` |
+| [Node.js](https://nodejs.org) 18 ke atas | alat kod QR | `node -v` |
+| Python 3 | alat jana data | `python3 --version` |
+| Git dan [GitHub CLI](https://cli.github.com) (`gh`) | simpan kod dan cipta repo | `gh auth status` |
+| [Vercel CLI](https://vercel.com/docs/cli) | deploy laman | `vercel whoami` |
+
+Akaun yang perlu: GitHub (percuma) dan Vercel (percuma, log masuk dengan GitHub). Log masuk kedua-duanya dahulu dengan `gh auth login` dan `vercel login`.
+
+### Apa yang perlu anda sediakan
+1. **Senarai tugas** dalam CSV dengan lajur `nama,emel,unit,jawatan,skor`, satu baris setiap tugas. Dari Google Sheets: Fail > Muat turun > CSV. Lihat [alat/contoh.csv](alat/contoh.csv).
+2. **Nama sekolah** penuh dan **tahun** pek.
+3. **Nama projek Vercel**, contoh `pek-tugas-skbd`. Alamat laman menjadi `pek-tugas-skbd.vercel.app`.
+4. **Logo sekolah** (pilihan): PNG atau WebP segi empat sama, bawah 100 KB.
+5. **Nama unit** yang membina laman, contoh `Unit ICT` (dipaparkan di belakang pek).
+
+### Langkah
+1. Dalam Claude Code, pasang plugin:
+   ```
+   /plugin marketplace add oyendevlab/pek-tugas
+   /plugin install pek-tugas@pek-tugas
+   ```
+2. Buat folder kosong untuk sekolah anda, letak CSV dan logo di dalamnya, dan buka Claude Code di situ.
+3. Taip arahan, contohnya:
+   > Bina pek tugas untuk SK Bukit Damai tahun 2027. Data dalam tugas.csv, logo dalam logo.png, nama projek Vercel pek-tugas-skbd, unit pencipta Unit ICT.
+4. AI akan menyalin templat, menjana data, menguji di pelayar, mencipta repo GitHub **private**, deploy ke Vercel, menjana kod QR, dan melaporkan senarai semakan. Jika nama projek sudah diambil, ia akan berhenti dan bertanya.
+5. Buka alamat laman, cuba emel anda sendiri, dan paparkan **Mod projektor** dalam mesyuarat untuk guru mengimbas.
+
+### Kemas kini kemudian
+Ubah CSV dan beri arahan "kemas kini data pek tugas daripada tugas.csv". Setiap push ke GitHub deploy semula secara automatik.
 
 ## Privasi
 - `index.html` tidak menyimpan emel, hanya cincangan (`cincang('pek27|' + emel)`). Emel tidak boleh dipulihkan daripada fail.
